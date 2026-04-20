@@ -1,0 +1,753 @@
+Microsoft Windows [Version 10.0.26200.8037]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\mayur>mysql -u root -p
+Enter password: **********
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 10
+Server version: 8.0.45 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2026, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> create database extra_data;
+Query OK, 1 row affected (0.06 sec)
+
+mysql> use extra_data;
+Database changed
+mysql> source C:/Users/mayur/Downloads/data.sql
+Query OK, 0 rows affected (0.02 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.02 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.06 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 5 rows affected (0.01 sec)
+Records: 5  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.04 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 5 rows affected (0.00 sec)
+Records: 5  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.05 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 8 rows affected (0.00 sec)
+Records: 8  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.05 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 6 rows affected (0.00 sec)
+Records: 6  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.05 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 6 rows affected (0.00 sec)
+Records: 6  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.02 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 5 rows affected (0.00 sec)
+Records: 5  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+mysql> show tables;
++----------------------+
+| Tables_in_extra_data |
++----------------------+
+| customers            |
+| dept                 |
+| faculty              |
+| order_details        |
+| orders               |
+| product              |
++----------------------+
+6 rows in set (0.02 sec)
+
+mysql>  select * from dept;
++------+-----------+
+| d_id | dept_name |
++------+-----------+
+|    3 | eng       |
+|    2 | hin       |
+|    4 | math      |
+|    5 | sci       |
+|    1 | tel       |
++------+-----------+
+5 rows in set (0.00 sec)
+
+mysql>  insert into faculty values(109,'william',33000,'2026-03-2',null,'william@gmail.com');
+Query OK, 1 row affected (0.02 sec)
+
+mysql> select * from faculty;
++------+---------+--------+------------+---------+-------------------+
+| f_id | f_name  | salary | doj        | dept_id | email_id          |
++------+---------+--------+------------+---------+-------------------+
+|  101 | anusha  |  50000 | 2022-11-02 |       1 | anusha@gmail.com  |
+|  102 | sam     |  50000 | 2025-09-02 |       1 | sam@gmail.com     |
+|  103 | ram     |  45000 | 2025-09-02 |       2 | ram@gmail.com     |
+|  104 | ali     |  30000 | 2022-03-01 |       3 | ali@gmail.com     |
+|  105 | ravi    |  80000 | 2018-03-01 |       3 | ravi@gmail.com    |
+|  106 | jhon    |  45000 | 2020-06-01 |       3 | jhon@gmail.com    |
+|  107 | ram     |  25000 | 2025-09-02 |       4 | ram@gmail.com     |
+|  108 | smith   |  60000 | 2021-07-20 |       4 | smith@gmail.com   |
+|  109 | william |  33000 | 2026-03-02 |    NULL | william@gmail.com |
++------+---------+--------+------------+---------+-------------------+
+9 rows in set (0.00 sec)
+
+mysql> select * from faculty where dept_id is null;
++------+---------+--------+------------+---------+-------------------+
+| f_id | f_name  | salary | doj        | dept_id | email_id          |
++------+---------+--------+------------+---------+-------------------+
+|  109 | william |  33000 | 2026-03-02 |    NULL | william@gmail.com |
++------+---------+--------+------------+---------+-------------------+
+1 row in set (0.00 sec)
+
+mysql>  select * from faculty where dept_id is not null;
++------+--------+--------+------------+---------+------------------+
+| f_id | f_name | salary | doj        | dept_id | email_id         |
++------+--------+--------+------------+---------+------------------+
+|  101 | anusha |  50000 | 2022-11-02 |       1 | anusha@gmail.com |
+|  102 | sam    |  50000 | 2025-09-02 |       1 | sam@gmail.com    |
+|  103 | ram    |  45000 | 2025-09-02 |       2 | ram@gmail.com    |
+|  104 | ali    |  30000 | 2022-03-01 |       3 | ali@gmail.com    |
+|  105 | ravi   |  80000 | 2018-03-01 |       3 | ravi@gmail.com   |
+|  106 | jhon   |  45000 | 2020-06-01 |       3 | jhon@gmail.com   |
+|  107 | ram    |  25000 | 2025-09-02 |       4 | ram@gmail.com    |
+|  108 | smith  |  60000 | 2021-07-20 |       4 | smith@gmail.com  |
++------+--------+--------+------------+---------+------------------+
+8 rows in set (0.00 sec)
+
+mysql> select f_name from faculty where f_name like '%am';
++---------+
+| f_name  |
++---------+
+| sam     |
+| ram     |
+| ram     |
+| william |
++---------+
+4 rows in set (0.00 sec)
+
+mysql>  select f_name from faculty where f_name like 'r%';
++--------+
+| f_name |
++--------+
+| ram    |
+| ravi   |
+| ram    |
++--------+
+3 rows in set (0.00 sec)
+
+mysql>  select f_name from faculty where f_name like 'a%';
++--------+
+| f_name |
++--------+
+| anusha |
+| ali    |
++--------+
+2 rows in set (0.00 sec)
+
+mysql> select f_name from faculty where f_name like '_a%';
++--------+
+| f_name |
++--------+
+| sam    |
+| ram    |
+| ravi   |
+| ram    |
++--------+
+4 rows in set (0.00 sec)
+
+mysql> select 3 & 2;
++-------+
+| 3 & 2 |
++-------+
+|     2 |
++-------+
+1 row in set (0.00 sec)
+
+mysql> select 3 | 2;
++-------+
+| 3 | 2 |
++-------+
+|     3 |
++-------+
+1 row in set (0.00 sec)
+
+mysql> select 3 ^ 2;
++-------+
+| 3 ^ 2 |
++-------+
+|     1 |
++-------+
+1 row in set (0.00 sec)
+
+mysql> select ~1;
++----------------------+
+| ~1                   |
++----------------------+
+| 18446744073709551614 |
++----------------------+
+1 row in set (0.00 sec)
+
+mysql> select 4 >>1;
++-------+
+| 4 >>1 |
++-------+
+|     2 |
++-------+
+1 row in set (0.00 sec)
+
+mysql> select 4>>3;
++------+
+| 4>>3 |
++------+
+|    0 |
++------+
+1 row in set (0.00 sec)
+
+mysql> select 4>>5;
++------+
+| 4>>5 |
++------+
+|    0 |
++------+
+1 row in set (0.00 sec)
+
+mysql> select concat('mayura','  ','is','trainee');
++--------------------------------------+
+| concat('mayura','  ','is','trainee') |
++--------------------------------------+
+| mayura  istrainee                    |
++--------------------------------------+
+1 row in set (0.00 sec)
+
+mysql> select concat('mayura','');
++---------------------+
+| concat('mayura','') |
++---------------------+
+| mayura              |
++---------------------+
+1 row in set (0.00 sec)
+
+mysql> select concat('mayura','','mayura');
++------------------------------+
+| concat('mayura','','mayura') |
++------------------------------+
+| mayuramayura                 |
++------------------------------+
+1 row in set (0.00 sec)
+
+mysql> select concat('mayura','','mayura',null);
++-----------------------------------+
+| concat('mayura','','mayura',null) |
++-----------------------------------+
+| NULL                              |
++-----------------------------------+
+1 row in set (0.00 sec)
+
+mysql> select concat(f_name,' ',salary) from faculty;
++---------------------------+
+| concat(f_name,' ',salary) |
++---------------------------+
+| anusha 50000              |
+| sam 50000                 |
+| ram 45000                 |
+| ali 30000                 |
+| ravi 80000                |
+| jhon 45000                |
+| ram 25000                 |
+| smith 60000               |
+| william 33000             |
++---------------------------+
+9 rows in set (0.00 sec)
+
+mysql> select contact_ws('_','mayura','mayura');
+ERROR 1305 (42000): FUNCTION extra_data.contact_ws does not exist
+mysql> select concat_ws('_','mayura','mayura');
++----------------------------------+
+| concat_ws('_','mayura','mayura') |
++----------------------------------+
+| mayura_mayura                    |
++----------------------------------+
+1 row in set (0.00 sec)
+
+mysql> select substr('codetantra',1,4);
++--------------------------+
+| substr('codetantra',1,4) |
++--------------------------+
+| code                     |
++--------------------------+
+1 row in set (0.00 sec)
+
+mysql> select substr('codetantra',5,4);
++--------------------------+
+| substr('codetantra',5,4) |
++--------------------------+
+| tant                     |
++--------------------------+
+1 row in set (0.00 sec)
+
+mysql> select substr('codetantra',-4,4);
++---------------------------+
+| substr('codetantra',-4,4) |
++---------------------------+
+| ntra                      |
++---------------------------+
+1 row in set (0.00 sec)
+
+mysql> select substr('2020-02-23',1,4);
++--------------------------+
+| substr('2020-02-23',1,4) |
++--------------------------+
+| 2020                     |
++--------------------------+
+1 row in set (0.00 sec)
+
+mysql> --fetch f_name ,doj who joined after 2020 year;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '--fetch f_name ,doj who joined after 2020 year' at line 1
+mysql> -- fetch f_name ,doj who joined after 2020 year;
+mysql> select f_name,doj from faculty where substr(doj,1,4)>'2020';
++---------+------------+
+| f_name  | doj        |
++---------+------------+
+| anusha  | 2022-11-02 |
+| sam     | 2025-09-02 |
+| ram     | 2025-09-02 |
+| ali     | 2022-03-01 |
+| ram     | 2025-09-02 |
+| smith   | 2021-07-20 |
+| william | 2026-03-02 |
++---------+------------+
+7 rows in set (0.00 sec)
+
+mysql> -- fetch f_name from faculty where f_name ends with 'am';
+mysql> select f_name from facutly where substr(f_name,-2,2)='am';
+ERROR 1146 (42S02): Table 'extra_data.facutly' doesn't exist
+mysql> select f_name from faculty where substr(f_name,-2,2)='am';
++---------+
+| f_name  |
++---------+
+| sam     |
+| ram     |
+| ram     |
+| william |
++---------+
+4 rows in set (0.00 sec)
+
+mysql> select substr('code' from 1 for 2);
++-----------------------------+
+| substr('code' from 1 for 2) |
++-----------------------------+
+| co                          |
++-----------------------------+
+1 row in set (0.00 sec)
+
+mysql> select insert ('codegnan',5,4,'tantra');
++----------------------------------+
+| insert ('codegnan',5,4,'tantra') |
++----------------------------------+
+| codetantra                       |
++----------------------------------+
+1 row in set (0.00 sec)
+
+mysql> select insert ('codegnan',5,2,'tantra');
++----------------------------------+
+| insert ('codegnan',5,2,'tantra') |
++----------------------------------+
+| codetantraan                     |
++----------------------------------+
+1 row in set (0.00 sec)
+
+mysql> select insert ('codegnan',5,0,'tantra');
++----------------------------------+
+| insert ('codegnan',5,0,'tantra') |
++----------------------------------+
+| codetantragnan                   |
++----------------------------------+
+1 row in set (0.00 sec)
+
+mysql> -- fetch replace ;
+mysql> select reverse('mayura');
++-------------------+
+| reverse('mayura') |
++-------------------+
+| aruyam            |
++-------------------+
+1 row in set (0.00 sec)
+
+mysql> select replace('i am mayura from nidadavole','nidadavole','ndd');
++-----------------------------------------------------------+
+| replace('i am mayura from nidadavole','nidadavole','ndd') |
++-----------------------------------------------------------+
+| i am mayura from ndd                                      |
++-----------------------------------------------------------+
+1 row in set (0.00 sec)
+
+mysql> select repalce(221,'1',0);
+ERROR 1305 (42000): FUNCTION extra_data.repalce does not exist
+mysql> select replace(221,'1',0);
++--------------------+
+| replace(221,'1',0) |
++--------------------+
+| 220                |
++--------------------+
+1 row in set (0.00 sec)
+
+mysql> select length('mayura');
++------------------+
+| length('mayura') |
++------------------+
+|                6 |
++------------------+
+1 row in set (0.00 sec)
+
+mysql> -- fetch a colimn with f_name along with doj year and lenght of the f_name;
+mysql> select concat(f_name,substr(doj,1,4),length(f_name);
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1
+mysql> select concat(f_name,substr(doj,1,4),length(f_name) from faculty;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'from faculty' at line 1
+mysql> select concat(f_name,' ',substr(doj,1,4),' ',length(f_name)) from faculty;
++-------------------------------------------------------+
+| concat(f_name,' ',substr(doj,1,4),' ',length(f_name)) |
++-------------------------------------------------------+
+| anusha 2022 6                                         |
+| sam 2025 3                                            |
+| ram 2025 3                                            |
+| ali 2022 3                                            |
+| ravi 2018 4                                           |
+| jhon 2020 4                                           |
+| ram 2025 3                                            |
+| smith 2021 5                                          |
+| william 2026 7                                        |
++-------------------------------------------------------+
+9 rows in set (0.00 sec)
+
+mysql> select trim('     mayura    ');
++-------------------------+
+| trim('     mayura    ') |
++-------------------------+
+| mayura                  |
++-------------------------+
+1 row in set (0.00 sec)
+
+mysql> select trim('/','///mayura///');
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ','///mayura///')' at line 1
+mysql> select pow(2,3);
++----------+
+| pow(2,3) |
++----------+
+|        8 |
++----------+
+1 row in set (0.00 sec)
+
+mysql> select ceil(5.34);
++------------+
+| ceil(5.34) |
++------------+
+|          6 |
++------------+
+1 row in set (0.01 sec)
+
+mysql> select ceiling(4.35);
++---------------+
+| ceiling(4.35) |
++---------------+
+|             5 |
++---------------+
+1 row in set (0.01 sec)
+
+mysql> select floor(44.55);
++--------------+
+| floor(44.55) |
++--------------+
+|           44 |
++--------------+
+1 row in set (0.00 sec)
+
+mysql> select year(doj) from faculty;
++-----------+
+| year(doj) |
++-----------+
+|      2022 |
+|      2025 |
+|      2025 |
+|      2022 |
+|      2018 |
+|      2020 |
+|      2025 |
+|      2021 |
+|      2026 |
++-----------+
+9 rows in set (0.01 sec)
+
+mysql> select day(doj) from faculty;
++----------+
+| day(doj) |
++----------+
+|        2 |
+|        2 |
+|        2 |
+|        1 |
+|        1 |
+|        1 |
+|        2 |
+|       20 |
+|        2 |
++----------+
+9 rows in set (0.00 sec)
+
+mysql> select month(doj) from faculty;
++------------+
+| month(doj) |
++------------+
+|         11 |
+|          9 |
+|          9 |
+|          3 |
+|          3 |
+|          6 |
+|          9 |
+|          7 |
+|          3 |
++------------+
+9 rows in set (0.00 sec)
+
+mysql> select dayname(doj) from faculty;
++--------------+
+| dayname(doj) |
++--------------+
+| Wednesday    |
+| Tuesday      |
+| Tuesday      |
+| Tuesday      |
+| Thursday     |
+| Monday       |
+| Tuesday      |
+| Tuesday      |
+| Monday       |
++--------------+
+9 rows in set (0.01 sec)
+
+mysql> select monthname(doj) fromm facutly;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'facutly' at line 1
+mysql> select monthname(doj) fromm faculty;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'faculty' at line 1
+mysql>
+mysql> select monthname(doj) from faculty;
++----------------+
+| monthname(doj) |
++----------------+
+| November       |
+| September      |
+| September      |
+| March          |
+| March          |
+| June           |
+| September      |
+| July           |
+| March          |
++----------------+
+9 rows in set (0.00 sec)
+
+mysql> select weekofyear('2026-04-06');
++--------------------------+
+| weekofyear('2026-04-06') |
++--------------------------+
+|                       15 |
++--------------------------+
+1 row in set (0.01 sec)
+
+mysql> select datediff('2026-04-07','2026-03-05');
++-------------------------------------+
+| datediff('2026-04-07','2026-03-05') |
++-------------------------------------+
+|                                  33 |
++-------------------------------------+
+1 row in set (0.00 sec)
+
+mysql> select date_add('2026-04-07',interval 50 days);
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'days)' at line 1
+mysql> select date_add('2026-04-07',interval 50 day);
++----------------------------------------+
+| date_add('2026-04-07',interval 50 day) |
++----------------------------------------+
+| 2026-05-27                             |
++----------------------------------------+
+1 row in set (0.00 sec)
+
+mysql> select date_add('2026-04-07',interval 10 year);
++-----------------------------------------+
+| date_add('2026-04-07',interval 10 year) |
++-----------------------------------------+
+| 2036-04-07                              |
++-----------------------------------------+
+1 row in set (0.00 sec)
+
+mysql> select now();
++---------------------+
+| now()               |
++---------------------+
+| 2026-04-07 12:17:19 |
++---------------------+
+1 row in set (0.00 sec)
+
+mysql> select current_timestamp();
++---------------------+
+| current_timestamp() |
++---------------------+
+| 2026-04-07 12:18:56 |
++---------------------+
+1 row in set (0.00 sec)
+
+mysql> create table dummy(id int unsigned,regtime datetime default now());
+Query OK, 0 rows affected (0.04 sec)
+
+mysql> select*from dummy;
+Empty set (0.00 sec)
+
+mysql> insert into dummy(id) value(1);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> select * from dummy;
++------+---------------------+
+| id   | regtime             |
++------+---------------------+
+|    1 | 2026-04-07 12:21:24 |
++------+---------------------+
+1 row in set (0.00 sec)
+
+mysql>

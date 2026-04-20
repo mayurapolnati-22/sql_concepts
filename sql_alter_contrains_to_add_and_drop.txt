@@ -1,0 +1,196 @@
+Microsoft Windows [Version 10.0.26200.8246]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\mayur>mysql -u root -p
+Enter password: **********
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 10
+Server version: 8.0.45 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2026, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> -- alter constrains
+mysql> use extra_data;
+Database changed
+mysql> create table book(book_id int,book_name varchar(50));
+Query OK, 0 rows affected (0.12 sec)
+
+mysql> -- alter to add primary key
+mysql> alter table book add primary key(book_id);
+Query OK, 0 rows affected (0.05 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+mysql> desc book;
++-----------+-------------+------+-----+---------+-------+
+| Field     | Type        | Null | Key | Default | Extra |
++-----------+-------------+------+-----+---------+-------+
+| book_id   | int         | NO   | PRI | NULL    |       |
+| book_name | varchar(50) | YES  |     | NULL    |       |
++-----------+-------------+------+-----+---------+-------+
+2 rows in set (0.03 sec)
+
+mysql> -- alter to add unique key
+mysql> alter table book add unique key(book_name);
+Query OK, 0 rows affected (0.02 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+mysql> desc book;
++-----------+-------------+------+-----+---------+-------+
+| Field     | Type        | Null | Key | Default | Extra |
++-----------+-------------+------+-----+---------+-------+
+| book_id   | int         | NO   | PRI | NULL    |       |
+| book_name | varchar(50) | YES  | UNI | NULL    |       |
++-----------+-------------+------+-----+---------+-------+
+2 rows in set (0.00 sec)
+
+mysql> alter table book modify column book_id int auto_increment;
+Query OK, 0 rows affected (0.12 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+mysql> desc book;
++-----------+-------------+------+-----+---------+----------------+
+| Field     | Type        | Null | Key | Default | Extra          |
++-----------+-------------+------+-----+---------+----------------+
+| book_id   | int         | NO   | PRI | NULL    | auto_increment |
+| book_name | varchar(50) | YES  | UNI | NULL    |                |
++-----------+-------------+------+-----+---------+----------------+
+2 rows in set (0.00 sec)
+
+mysql> alter table book modify column book_name varchar(50) not null;
+Query OK, 0 rows affected (0.07 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+mysql> alter table book auto_incretment=200;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'auto_incretment=200' at line 1
+mysql> alter table book auto_increment=200;
+Query OK, 0 rows affected (0.01 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+mysql> insert into book(book_name) values('life');
+Query OK, 1 row affected (0.01 sec)
+
+mysql> desc book;
++-----------+-------------+------+-----+---------+----------------+
+| Field     | Type        | Null | Key | Default | Extra          |
++-----------+-------------+------+-----+---------+----------------+
+| book_id   | int         | NO   | PRI | NULL    | auto_increment |
+| book_name | varchar(50) | NO   | UNI | NULL    |                |
++-----------+-------------+------+-----+---------+----------------+
+2 rows in set (0.00 sec)
+
+mysql> -- alter to add default;
+mysql> alter table book modify book_name varchar(50) not null default 'na';
+Query OK, 0 rows affected (0.01 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+mysql> -- alter to add foreign key;
+mysql> create table rent_book(rent_id int primary key ,book_id int);
+Query OK, 0 rows affected (0.02 sec)
+
+mysql> decs rent
+    -> desc rent_book;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'decs rent
+desc rent_book' at line 1
+mysql> desc rent_book;
++---------+------+------+-----+---------+-------+
+| Field   | Type | Null | Key | Default | Extra |
++---------+------+------+-----+---------+-------+
+| rent_id | int  | NO   | PRI | NULL    |       |
+| book_id | int  | YES  |     | NULL    |       |
++---------+------+------+-----+---------+-------+
+2 rows in set (0.00 sec)
+
+mysql> alter table rent_book add foreign key(book_id) references book(book_id);
+Query OK, 0 rows affected (0.08 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+mysql> desc rent_book;
++---------+------+------+-----+---------+-------+
+| Field   | Type | Null | Key | Default | Extra |
++---------+------+------+-----+---------+-------+
+| rent_id | int  | NO   | PRI | NULL    |       |
+| book_id | int  | YES  | MUL | NULL    |       |
++---------+------+------+-----+---------+-------+
+2 rows in set (0.00 sec)
+
+mysql> -- alter to drop auto_increment;
+mysql> show create table rent_book;
++-----------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Table     | Create Table                                                                                                                                                                                                                                                                                        |
++-----------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| rent_book | CREATE TABLE `rent_book` (
+  `rent_id` int NOT NULL,
+  `book_id` int DEFAULT NULL,
+  PRIMARY KEY (`rent_id`),
+  KEY `book_id` (`book_id`),
+  CONSTRAINT `rent_book_ibfk_1` FOREIGN KEY (`book_id`) REFERENCES `book` (`book_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci |
++-----------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+1 row in set (0.00 sec)
+
+mysql> alter table rent_book drop foreign key rent_book_ibfk_1;
+Query OK, 0 rows affected (0.01 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+mysql> desc rent_book;
++---------+------+------+-----+---------+-------+
+| Field   | Type | Null | Key | Default | Extra |
++---------+------+------+-----+---------+-------+
+| rent_id | int  | NO   | PRI | NULL    |       |
+| book_id | int  | YES  | MUL | NULL    |       |
++---------+------+------+-----+---------+-------+
+2 rows in set (0.00 sec)
+
+mysql> alter table rent_book drop index book_id;
+Query OK, 0 rows affected (0.01 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+mysql> desc rent_book;
++---------+------+------+-----+---------+-------+
+| Field   | Type | Null | Key | Default | Extra |
++---------+------+------+-----+---------+-------+
+| rent_id | int  | NO   | PRI | NULL    |       |
+| book_id | int  | YES  |     | NULL    |       |
++---------+------+------+-----+---------+-------+
+2 rows in set (0.00 sec)
+
+mysql> -- alter to drop auto_increment;
+mysql> alter table book modify coulmn book_id int not null;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'book_id int not null' at line 1
+mysql> alter table book drop auto_increment;
+ERROR 1091 (42000): Can't DROP 'auto_increment'; check that column/key exists
+mysql>
+mysql> alter table book drop primary key;
+ERROR 1075 (42000): Incorrect table definition; there can be only one auto column and it must be defined as a key
+mysql> create table dummy1(id int unique key);
+Query OK, 0 rows affected (0.05 sec)
+
+mysql> desc dummy;
++---------+--------------+------+-----+-------------------+-------------------+
+| Field   | Type         | Null | Key | Default           | Extra             |
++---------+--------------+------+-----+-------------------+-------------------+
+| id      | int unsigned | YES  |     | NULL              |                   |
+| regtime | datetime     | YES  |     | CURRENT_TIMESTAMP | DEFAULT_GENERATED |
++---------+--------------+------+-----+-------------------+-------------------+
+2 rows in set (0.00 sec)
+
+mysql> show create table dummy1;
++--------+----------------------------------------------------------------------------------------------------------------------------------------------+
+| Table  | Create Table                                                                                                                                 |
++--------+----------------------------------------------------------------------------------------------------------------------------------------------+
+| dummy1 | CREATE TABLE `dummy1` (
+  `id` int DEFAULT NULL,
+  UNIQUE KEY `id` (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci |
++--------+----------------------------------------------------------------------------------------------------------------------------------------------+
+1 row in set (0.00 sec)
+
+mysql> alter table dummy drop index id;
+ERROR 1091 (42000): Can't DROP 'id'; check that column/key exists
+mysql>

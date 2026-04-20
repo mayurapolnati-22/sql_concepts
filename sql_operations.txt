@@ -1,0 +1,692 @@
+Microsoft Windows [Version 10.0.26100.7840]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\dasar>mysql -u root -p
+Enter password: ********
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 14
+Server version: 8.0.45 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2026, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> create database extra_db;
+Query OK, 1 row affected (0.13 sec)
+
+mysql> use extra_db;
+Database changed
+mysql> source C:/Users/dasar/Downloads/data.sql
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.03 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.09 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 5 rows affected (0.01 sec)
+Records: 5  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.07 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 5 rows affected (0.01 sec)
+Records: 5  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.06 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 8 rows affected (0.01 sec)
+Records: 8  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.07 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 6 rows affected (0.00 sec)
+Records: 6  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.07 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 6 rows affected (0.00 sec)
+Records: 6  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.05 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 5 rows affected (0.01 sec)
+Records: 5  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+mysql> show tables;
++--------------------+
+| Tables_in_extra_db |
++--------------------+
+| customers          |
+| dept               |
+| faculty            |
+| order_details      |
+| orders             |
+| product            |
++--------------------+
+6 rows in set (0.04 sec)
+
+mysql> desc customers;
++------------+-------------+------+-----+---------+-------+
+| Field      | Type        | Null | Key | Default | Extra |
++------------+-------------+------+-----+---------+-------+
+| CustomerID | int         | NO   | PRI | NULL    |       |
+| Name       | varchar(50) | YES  |     | NULL    |       |
+| Age        | int         | YES  |     | NULL    |       |
+| City       | varchar(50) | YES  |     | NULL    |       |
++------------+-------------+------+-----+---------+-------+
+4 rows in set (0.01 sec)
+
+mysql> desc dept;
++-----------+--------------+------+-----+---------+-------+
+| Field     | Type         | Null | Key | Default | Extra |
++-----------+--------------+------+-----+---------+-------+
+| d_id      | int unsigned | NO   | PRI | NULL    |       |
+| dept_name | varchar(50)  | YES  | UNI | NULL    |       |
++-----------+--------------+------+-----+---------+-------+
+2 rows in set (0.00 sec)
+
+mysql> desc faculty;
++----------+--------------+------+-----+---------+-------+
+| Field    | Type         | Null | Key | Default | Extra |
++----------+--------------+------+-----+---------+-------+
+| f_id     | int unsigned | NO   | PRI | NULL    |       |
+| f_name   | varchar(50)  | NO   |     | NULL    |       |
+| salary   | int unsigned | YES  |     | NULL    |       |
+| doj      | date         | YES  |     | NULL    |       |
+| dept_id  | int unsigned | YES  | MUL | NULL    |       |
+| email_id | varchar(50)  | YES  |     | NULL    |       |
++----------+--------------+------+-----+---------+-------+
+6 rows in set (0.01 sec)
+
+mysql> desc order_details;
++---------------+------+------+-----+---------+-------+
+| Field         | Type | Null | Key | Default | Extra |
++---------------+------+------+-----+---------+-------+
+| OrderDetailID | int  | NO   | PRI | NULL    |       |
+| OrderID       | int  | YES  | MUL | NULL    |       |
+| ProductID     | int  | YES  | MUL | NULL    |       |
+| Quantity      | int  | YES  |     | NULL    |       |
++---------------+------+------+-----+---------+-------+
+4 rows in set (0.00 sec)
+
+mysql> desc orders;
++------------+------+------+-----+---------+-------+
+| Field      | Type | Null | Key | Default | Extra |
++------------+------+------+-----+---------+-------+
+| OrderID    | int  | NO   | PRI | NULL    |       |
+| CustomerID | int  | YES  | MUL | NULL    |       |
+| OrderDate  | date | YES  |     | NULL    |       |
++------------+------+------+-----+---------+-------+
+3 rows in set (0.01 sec)
+
+mysql> desc product;
++-------------+---------------+------+-----+---------+-------+
+| Field       | Type          | Null | Key | Default | Extra |
++-------------+---------------+------+-----+---------+-------+
+| ProductID   | int           | NO   | PRI | NULL    |       |
+| ProductName | varchar(50)   | YES  |     | NULL    |       |
+| Price       | decimal(10,2) | YES  |     | NULL    |       |
++-------------+---------------+------+-----+---------+-------+
+3 rows in set (0.00 sec)
+
+mysql> select * from dept;
++------+-----------+
+| d_id | dept_name |
++------+-----------+
+|    3 | eng       |
+|    2 | hin       |
+|    4 | math      |
+|    5 | sci       |
+|    1 | tel       |
++------+-----------+
+5 rows in set (0.00 sec)
+
+mysql> fetch d_id from dept where dept_name is tel
+    ->  --  fetch d_id from dept where dept_name is tel
+    -> select * from dept;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'fetch d_id from dept where dept_name is tel
+
+select * from dept' at line 1
+mysql>  __ fetch d_id from dept where  dept_name is tel
+    -> select d_id from dept where dept_name-'tel'
+    -> select d_id from dept where dept_name-'tel';
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '__ fetch d_id from dept where  dept_name is tel
+select d_id from dept where dept' at line 1
+mysql> select d_id from dept where dept_name-'tel';
+Empty set, 10 warnings (0.01 sec)
+
+mysql> select  d_id from dept where dept_name='tel';
++------+
+| d_id |
++------+
+|    1 |
++------+
+1 row in set (0.00 sec)
+
+mysql>  -- fetch emp_name,salary from faculty where dept_id=3;
+mysql> desc faculty;
++----------+--------------+------+-----+---------+-------+
+| Field    | Type         | Null | Key | Default | Extra |
++----------+--------------+------+-----+---------+-------+
+| f_id     | int unsigned | NO   | PRI | NULL    |       |
+| f_name   | varchar(50)  | NO   |     | NULL    |       |
+| salary   | int unsigned | YES  |     | NULL    |       |
+| doj      | date         | YES  |     | NULL    |       |
+| dept_id  | int unsigned | YES  | MUL | NULL    |       |
+| email_id | varchar(50)  | YES  |     | NULL    |       |
++----------+--------------+------+-----+---------+-------+
+6 rows in set (0.01 sec)
+
+mysql> select f_name,salary from faculty where f_id=3;
+Empty set (0.01 sec)
+
+mysql> select f_name,salary from faculty where dept_id=3;
++--------+--------+
+| f_name | salary |
++--------+--------+
+| ali    |  30000 |
+| ravi   |  80000 |
+| jhon   |  45000 |
++--------+--------+
+3 rows in set (0.01 sec)
+
+mysql>  select 4+5;
++-----+
+| 4+5 |
++-----+
+|   9 |
++-----+
+1 row in set (0.00 sec)
+
+mysql> select salary from faculty where f_id=101 +
+    ->  select 4+5;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'select 4+5' at line 2
+mysql> select salary +(select salary from faculty where f_id=102 as empsal from faculty where f_id=101;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'as empsal from faculty where f_id=101' at line 1
+mysql> select salary +(select salary from faculty where f_id=102) as empsal from faculty where f_id=101;
++--------+
+| empsal |
++--------+
+| 100000 |
++--------+
+1 row in set (0.01 sec)
+
+mysql> select 6 div 3;
++---------+
+| 6 div 3 |
++---------+
+|       2 |
++---------+
+1 row in set (0.01 sec)
+
+mysql> select 6 % 3;
++-------+
+| 6 % 3 |
++-------+
+|     0 |
++-------+
+1 row in set (0.00 sec)
+
+mysql> select salary from faculty where salary % 5 =0;
++--------+
+| salary |
++--------+
+|  50000 |
+|  50000 |
+|  45000 |
+|  30000 |
+|  80000 |
+|  45000 |
+|  25000 |
+|  60000 |
++--------+
+8 rows in set (0.00 sec)
+
+mysql> select 7 and 8;
++---------+
+| 7 and 8 |
++---------+
+|       1 |
++---------+
+1 row in set (0.00 sec)
+
+mysql> --fetch faculty details where salary=45000 and dept_id=3;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '--fetch faculty details where salary=45000 and dept_id=3' at line 1
+mysql> select * from faculty where salary=45000 and dept_id=3;
++------+--------+--------+------------+---------+----------------+
+| f_id | f_name | salary | doj        | dept_id | email_id       |
++------+--------+--------+------------+---------+----------------+
+|  106 | jhon   |  45000 | 2020-06-01 |       3 | jhon@gmail.com |
++------+--------+--------+------------+---------+----------------+
+1 row in set (0.01 sec)
+
+mysql> select * from faculty;
++------+--------+--------+------------+---------+------------------+
+| f_id | f_name | salary | doj        | dept_id | email_id         |
++------+--------+--------+------------+---------+------------------+
+|  101 | anusha |  50000 | 2022-11-02 |       1 | anusha@gmail.com |
+|  102 | sam    |  50000 | 2025-09-02 |       1 | sam@gmail.com    |
+|  103 | ram    |  45000 | 2025-09-02 |       2 | ram@gmail.com    |
+|  104 | ali    |  30000 | 2022-03-01 |       3 | ali@gmail.com    |
+|  105 | ravi   |  80000 | 2018-03-01 |       3 | ravi@gmail.com   |
+|  106 | jhon   |  45000 | 2020-06-01 |       3 | jhon@gmail.com   |
+|  107 | ram    |  25000 | 2025-09-02 |       4 | ram@gmail.com    |
+|  108 | smith  |  60000 | 2021-07-20 |       4 | smith@gmail.com  |
++------+--------+--------+------------+---------+------------------+
+8 rows in set (0.00 sec)
+
+mysql> --fetch f_id,f_name from dept_id 1,3;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '--fetch f_id,f_name from dept_id 1,3' at line 1
+mysql> select 3 or 0;
++--------+
+| 3 or 0 |
++--------+
+|      1 |
++--------+
+1 row in set (0.00 sec)
+
+mysql> select f_id,f_name from faculty where dept_id=1 or dept_id=3;
++------+--------+
+| f_id | f_name |
++------+--------+
+|  101 | anusha |
+|  102 | sam    |
+|  104 | ali    |
+|  105 | ravi   |
+|  106 | jhon   |
++------+--------+
+5 rows in set (0.01 sec)
+
+mysql> -- fetch the faculty name except dept
+mysql> -- fetch the faculty name except dept_id=4;
+mysql> select f-name from faculty where  not dept_id=4;
+ERROR 1054 (42S22): Unknown column 'f' in 'field list'
+mysql> select f_name from faculty where  not dept_id=4;
++--------+
+| f_name |
++--------+
+| anusha |
+| sam    |
+| ram    |
+| ali    |
+| ravi   |
+| jhon   |
++--------+
+6 rows in set (0.01 sec)
+
+mysql> select 3>4 xor 5<6;
++-------------+
+| 3>4 xor 5<6 |
++-------------+
+|           1 |
++-------------+
+1 row in set (0.00 sec)
+
+mysql> -- fetch faculty salary ,doj where either salary>40000 or doj>2022;
+mysql> select salary,doj from faculty where salary>40000 xor doj>2022-12-31;
++--------+------------+
+| salary | doj        |
++--------+------------+
+|  30000 | 2022-03-01 |
+|  25000 | 2025-09-02 |
++--------+------------+
+2 rows in set, 1 warning (0.01 sec)
+
+mysql> select salary,doj from faculty where salary>40000 xor doj>2022-12-31;
++--------+------------+
+| salary | doj        |
++--------+------------+
+|  30000 | 2022-03-01 |
+|  25000 | 2025-09-02 |
++--------+------------+
+2 rows in set, 1 warning (0.00 sec)
+
+mysql> select salary,doj from faculty where salary>40000 xor doj>'2022-12-31';
++--------+------------+
+| salary | doj        |
++--------+------------+
+|  50000 | 2022-11-02 |
+|  80000 | 2018-03-01 |
+|  45000 | 2020-06-01 |
+|  25000 | 2025-09-02 |
+|  60000 | 2021-07-20 |
++--------+------------+
+5 rows in set (0.01 sec)
+
+mysql> select 4>4;
++-----+
+| 4>4 |
++-----+
+|   0 |
++-----+
+1 row in set (0.00 sec)
+
+mysql> select 4>=4;
++------+
+| 4>=4 |
++------+
+|    1 |
++------+
+1 row in set (0.00 sec)
+
+mysql> select 4!=4;
++------+
+| 4!=4 |
++------+
+|    0 |
++------+
+1 row in set (0.00 sec)
+
+mysql> select 4<>4;
++------+
+| 4<>4 |
++------+
+|    0 |
++------+
+1 row in set (0.00 sec)
+
+mysql> select 5 in(1,2,3,4,5,6,7,8);
++-----------------------+
+| 5 in(1,2,3,4,5,6,7,8) |
++-----------------------+
+|                     1 |
++-----------------------+
+1 row in set (0.01 sec)
+
+mysql> --fetch the faculty names from dept 1, or 3;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '--fetch the faculty names from dept 1, or 3' at line 1
+mysql> --fetch the faculty names from dept 1 or 3;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '--fetch the faculty names from dept 1 or 3' at line 1
+mysql> --  fetch  faculty names from dept 1 or 3;
+mysql> select f_name from faculty where dept_id in (1,3);
++--------+
+| f_name |
++--------+
+| anusha |
+| sam    |
+| ali    |
+| ravi   |
+| jhon   |
++--------+
+5 rows in set (0.00 sec)
+
+mysql> -- fetch faculty names except dept 4;
+mysql> select f_name drom faculty where dept_id in(1,2,3);
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'faculty where dept_id in(1,2,3)' at line 1
+mysql> select f_name from faculty where dept_id in (1,2,3);
++--------+
+| f_name |
++--------+
+| anusha |
+| sam    |
+| ram    |
+| ali    |
+| ravi   |
+| jhon   |
++--------+
+6 rows in set (0.01 sec)
+
+mysql> select 2 between 1 and 10;
++--------------------+
+| 2 between 1 and 10 |
++--------------------+
+|                  1 |
++--------------------+
+1 row in set (0.00 sec)
+
+mysql> -- fetch f_name,salary who salary is from 30000 between 80000;
+mysql> select salary from faculty who  salary is  between 30000 and 80000;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'salary is  between 30000 and 80000' at line 1
+mysql> select salary from faculty where  salary   between 30000 and 80000;
++--------+
+| salary |
++--------+
+|  50000 |
+|  50000 |
+|  45000 |
+|  30000 |
+|  80000 |
+|  45000 |
+|  60000 |
++--------+
+7 rows in set (0.00 sec)
+
+mysql> select salary from faculty where  salary  not between 30000 and 80000;
++--------+
+| salary |
++--------+
+|  25000 |
++--------+
+1 row in set (0.00 sec)
+
+mysql> select f_name,salary from faculty where  salary  not between 30000 and 80000;
++--------+--------+
+| f_name | salary |
++--------+--------+
+| ram    |  25000 |
++--------+--------+
+1 row in set (0.00 sec)
+
+mysql> selct * from faculty;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'selct * from faculty' at line 1
+mysql> select * from faculty ;
++------+--------+--------+------------+---------+------------------+
+| f_id | f_name | salary | doj        | dept_id | email_id         |
++------+--------+--------+------------+---------+------------------+
+|  101 | anusha |  50000 | 2022-11-02 |       1 | anusha@gmail.com |
+|  102 | sam    |  50000 | 2025-09-02 |       1 | sam@gmail.com    |
+|  103 | ram    |  45000 | 2025-09-02 |       2 | ram@gmail.com    |
+|  104 | ali    |  30000 | 2022-03-01 |       3 | ali@gmail.com    |
+|  105 | ravi   |  80000 | 2018-03-01 |       3 | ravi@gmail.com   |
+|  106 | jhon   |  45000 | 2020-06-01 |       3 | jhon@gmail.com   |
+|  107 | ram    |  25000 | 2025-09-02 |       4 | ram@gmail.com    |
+|  108 | smith  |  60000 | 2021-07-20 |       4 | smith@gmail.com  |
++------+--------+--------+------------+---------+------------------+
+8 rows in set (0.00 sec)
+
+mysql> insert into faculty values(109,'william',33000,'2026-03-2',william@gmail.com);
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '@gmail.com)' at line 1
+mysql> insert into faculty values(109,'william',33000,'2026-03-2', null,'william@gmail.com');
+Query OK, 1 row affected (0.06 sec)
+
+mysql> select * from faculty;
++------+---------+--------+------------+---------+-------------------+
+| f_id | f_name  | salary | doj        | dept_id | email_id          |
++------+---------+--------+------------+---------+-------------------+
+|  101 | anusha  |  50000 | 2022-11-02 |       1 | anusha@gmail.com  |
+|  102 | sam     |  50000 | 2025-09-02 |       1 | sam@gmail.com     |
+|  103 | ram     |  45000 | 2025-09-02 |       2 | ram@gmail.com     |
+|  104 | ali     |  30000 | 2022-03-01 |       3 | ali@gmail.com     |
+|  105 | ravi    |  80000 | 2018-03-01 |       3 | ravi@gmail.com    |
+|  106 | jhon    |  45000 | 2020-06-01 |       3 | jhon@gmail.com    |
+|  107 | ram     |  25000 | 2025-09-02 |       4 | ram@gmail.com     |
+|  108 | smith   |  60000 | 2021-07-20 |       4 | smith@gmail.com   |
+|  109 | william |  33000 | 2026-03-02 |    NULL | william@gmail.com |
++------+---------+--------+------------+---------+-------------------+
+9 rows in set (0.01 sec)
+
+mysql> select * from faculty where dept_id is null;
++------+---------+--------+------------+---------+-------------------+
+| f_id | f_name  | salary | doj        | dept_id | email_id          |
++------+---------+--------+------------+---------+-------------------+
+|  109 | william |  33000 | 2026-03-02 |    NULL | william@gmail.com |
++------+---------+--------+------------+---------+-------------------+
+1 row in set (0.00 sec)
+
+mysql> select * from faculty;
++------+---------+--------+------------+---------+-------------------+
+| f_id | f_name  | salary | doj        | dept_id | email_id          |
++------+---------+--------+------------+---------+-------------------+
+|  101 | anusha  |  50000 | 2022-11-02 |       1 | anusha@gmail.com  |
+|  102 | sam     |  50000 | 2025-09-02 |       1 | sam@gmail.com     |
+|  103 | ram     |  45000 | 2025-09-02 |       2 | ram@gmail.com     |
+|  104 | ali     |  30000 | 2022-03-01 |       3 | ali@gmail.com     |
+|  105 | ravi    |  80000 | 2018-03-01 |       3 | ravi@gmail.com    |
+|  106 | jhon    |  45000 | 2020-06-01 |       3 | jhon@gmail.com    |
+|  107 | ram     |  25000 | 2025-09-02 |       4 | ram@gmail.com     |
+|  108 | smith   |  60000 | 2021-07-20 |       4 | smith@gmail.com   |
+|  109 | william |  33000 | 2026-03-02 |    NULL | william@gmail.com |
++------+---------+--------+------------+---------+-------------------+
+9 rows in set (0.00 sec)
+
+mysql> select f_name from faculty where f_name like 'ram';
++--------+
+| f_name |
++--------+
+| ram    |
+| ram    |
++--------+
+2 rows in set (0.01 sec)
+
+mysql> select f_name from faculty where f_name like 'a%';
++--------+
+| f_name |
++--------+
+| anusha |
+| ali    |
++--------+
+2 rows in set (0.00 sec)
+
+mysql> select f_name from faculty where f_name like '_a%';
++--------+
+| f_name |
++--------+
+| sam    |
+| ram    |
+| ravi   |
+| ram    |
++--------+
+4 rows in set (0.00 sec)
+
+mysql>
